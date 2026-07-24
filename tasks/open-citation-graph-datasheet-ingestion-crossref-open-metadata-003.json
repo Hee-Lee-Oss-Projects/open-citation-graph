@@ -1,0 +1,30 @@
+{
+  "id": "open-citation-graph-datasheet-ingestion-crossref-open-metadata-003",
+  "title": "Datasheet/ingestion: Crossref (open metadata)",
+  "project": "open-citation-graph",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "open-science",
+    "metascience",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Crossref (open metadata) is an open source worth documenting for consistent, license-traceable reuse.",
+  "objective": "Document Crossref (open metadata): contents, access, license/terms, key fields, transformations, and a citation, following the schema.",
+  "acceptanceCriteria": [
+    "Accurate contents, access, and key fields for Crossref (open metadata)",
+    "Records the Crossref metadata terms correctly with a link",
+    "Notes caveats/limitations",
+    "License header + citation"
+  ],
+  "output": "deliverables/open-citation-graph-datasheet-ingestion-crossref-open-metadata-003.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

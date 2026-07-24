@@ -1,0 +1,30 @@
+{
+  "id": "open-citation-graph-query-examples-005",
+  "title": "Validated query examples",
+  "project": "open-citation-graph",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "open-science",
+    "metascience",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Examples show the graph is usable and correct.",
+  "objective": "Provide validated example queries over the schema with expected results and how they trace to sources.",
+  "acceptanceCriteria": [
+    ">=5 example queries with expected results",
+    "Each result traces to recorded provenance",
+    "Validated against the schema",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/open-citation-graph-query-examples-005.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "open-citation-graph-graph-schema-001",
+  "title": "Citation/claim graph schema + provenance model",
+  "project": "open-citation-graph",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "open-science",
+    "metascience",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "A clear, provenance-first schema underpins the graph.",
+  "objective": "Define the graph schema (works, citations, claims, sources) and the provenance model tying every edge to a source.",
+  "acceptanceCriteria": [
+    "Schema covers works, citations, claims, and sources",
+    "Every edge records provenance to an open source",
+    "Includes a worked example",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/open-citation-graph-graph-schema-001.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

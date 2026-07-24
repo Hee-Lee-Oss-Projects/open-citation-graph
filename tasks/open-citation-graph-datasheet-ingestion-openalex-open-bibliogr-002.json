@@ -1,0 +1,30 @@
+{
+  "id": "open-citation-graph-datasheet-ingestion-openalex-open-bibliogr-002",
+  "title": "Datasheet/ingestion: OpenAlex (open bibliographic data)",
+  "project": "open-citation-graph",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "open-science",
+    "metascience",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "OpenAlex (open bibliographic data) is an open source worth documenting for consistent, license-traceable reuse.",
+  "objective": "Document OpenAlex (open bibliographic data): contents, access, license/terms, key fields, transformations, and a citation, following the schema.",
+  "acceptanceCriteria": [
+    "Accurate contents, access, and key fields for OpenAlex (open bibliographic data)",
+    "Records the OpenAlex/CC0 terms correctly with a link",
+    "Notes caveats/limitations",
+    "License header + citation"
+  ],
+  "output": "deliverables/open-citation-graph-datasheet-ingestion-openalex-open-bibliogr-002.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

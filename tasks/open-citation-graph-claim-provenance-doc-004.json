@@ -1,0 +1,30 @@
+{
+  "id": "open-citation-graph-claim-provenance-doc-004",
+  "title": "Claim-provenance model documentation",
+  "project": "open-citation-graph",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "open-science",
+    "metascience",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Claims need careful, source-linked provenance to avoid misinformation.",
+  "objective": "Document how claims are represented and linked to sources, with rules that prevent unsourced or fabricated claims.",
+  "acceptanceCriteria": [
+    "Documents claim representation and source-linking rules",
+    "Explicitly forbids unsourced/fabricated claims",
+    "Includes examples",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/open-citation-graph-claim-provenance-doc-004.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
